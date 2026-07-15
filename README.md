@@ -56,7 +56,7 @@ npm run build
 
 ## Live Demo
 
-Coming Soon
+Visit the live application: https://task-folio-two.vercel.app/
 
 ## Author
 
